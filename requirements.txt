@@ -1,0 +1,14 @@
+# run_whisper_large_v3.py / run_whisper_turbo.py
+faster-whisper
+
+# run_sensevoice.py
+funasr
+modelscope
+
+# eng_scoring.py
+cmudict
+openpyxl
+pandas
+
+# mand_scoring.py
+opencc-python-reimplemented
